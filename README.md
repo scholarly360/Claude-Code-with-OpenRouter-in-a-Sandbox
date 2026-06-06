@@ -38,7 +38,7 @@ curl -fSSL https://claude.ai/install.sh | bash
 
 ---
 
-JSON
+```json
 {
   "env": {
     "ANTHROPIC_BASE_URL": "[https://openrouter.ai/api](https://openrouter.ai/api)",
@@ -46,6 +46,7 @@ JSON
     "ANTHROPIC_API_KEY": ""
   }
 }
+```
 
 ## Testing the Setup
 Once configuration files are ready, launch the interactive agent window within Visual Studio Code. You can issue natural language instructions (e.g., asking the tool to List files), which will safely execute commands through the OpenRouter endpoint pipeline directly inside your sandbox workspace.
