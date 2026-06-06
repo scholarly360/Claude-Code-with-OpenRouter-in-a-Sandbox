@@ -17,6 +17,10 @@ Docker Desktop: Required to host and run the containerized sandbox environment.
 ### 1. Set Up the Sandbox Environment
 A pre-configured Ubuntu Jammy Desktop container image (kasmweb/ubuntu-jammy-desktop) is pulled from Docker Hub.
 
+```
+docker run -d --name kasm-desktop --shm-size=1024m -p 6901:6901 -e VNC_PW=Random@32 -e KASM_USER=root --user root -v C:\Users\yogen\kasm-files:/home/kasm-user/persistent  kasmweb/ubuntu-jammy-desktop:1.18.0
+```
+
 The container is run with specific flags to expose a port (such as 6901) and map local directories. This approach ensures files and configurations remain persistent even if the container or Docker Desktop restarts.
 
 ### 2. Access and Update the Desktop
