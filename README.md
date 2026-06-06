@@ -3,7 +3,7 @@
 ## Objective
 The video demonstrates how to set up an isolated sandbox environment using Docker and OpenRouter to run Claude Code and test configurations without changing the host operating system.
 
-[Claude-Code-with-OpenRouter-in-a-Sandbox]([https://link-url-here.org](https://youtu.be/gnEhNpar1_M))
+[Claude-Code-with-OpenRouter-in-a-Sandbox](https://youtu.be/gnEhNpar1_M)
 
 
 ## Prerequisites
@@ -38,25 +38,6 @@ curl -fSSL https://claude.ai/install.sh | bash
 
 ---
 
-## Testing the Setup
-Once everything is configured, we are asking the model to list current files—through the integrated Claude Code panel in VS Code. The tool correctly leverages OpenRouter to execute tasks inside the isolated workspace.
-
-convert this into md file format
-
-3. Install Claude Code CLI
-Within the sandbox terminal, download and install the Claude Code command-line interface tool by running:
-
-Bash
-curl -fSSL [https://claude.ai/install.sh](https://claude.ai/install.sh) | bash
-4. Configure Visual Studio Code
-Open the pre-installed Visual Studio Code editor within your Ubuntu container workspace.
-
-Search for and install the Claude Code for VS Code extension.
-
-Create a primary project directory (e.g., FirstProject), add a subfolder named .claude, and create a file named settings.local.json.
-
-Add the environmental configuration structure to map to OpenRouter's endpoints:
-
 JSON
 {
   "env": {
@@ -65,7 +46,6 @@ JSON
     "ANTHROPIC_API_KEY": ""
   }
 }
-
 
 ## Testing the Setup
 Once configuration files are ready, launch the interactive agent window within Visual Studio Code. You can issue natural language instructions (e.g., asking the tool to List files), which will safely execute commands through the OpenRouter endpoint pipeline directly inside your sandbox workspace.
